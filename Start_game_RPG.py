@@ -30,7 +30,7 @@ def finding_stats():
     if (person['type'] == 'эльф' and int(person['age']) <= 79):
         person["health"] = rat*0.8
         person["m_dmg"] = rat*0.35
-        person['intellect'] = 3
+        person['intellect'] = 8
     elif (person['type'] == 'эльф' and int(person['age']) >= 80):
         person["health"] = rat*0.7
         person["m_dmg"] = rat*0.5
